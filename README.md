@@ -1,5 +1,9 @@
 # Boost make.fun's newest posts on X — 24 December 2026 edition
 
+[![make.fun · boost-x-daily-20261224-2000](https://make.fun/badge/boost-x-daily-20261224-2000.svg)](https://make.fun/bounty/boost-x-daily-20261224-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261224-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261224-2000/enisaishere-hue/makefun-boost-x-daily-20261224-2000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261224-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261224-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261224-2000/enisaishere-hue/makefun-boost-x-daily-20261224-2000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261224-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261224-2000)
+
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 ![Node: 22.18+](https://img.shields.io/badge/node-%3E%3D22.18-brightgreen)
 ![Bounty: make.fun](https://img.shields.io/badge/bounty-make.fun-blue)
